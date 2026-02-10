@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+<SaveVersion>14</SaveVersion>
+<Name>پروژه PVD</Name>
+<StartDate>2024-08-23T08:00:00</StartDate>
+<CurrencySymbol>تومان</CurrencySymbol>
+<Calendars>
+<Calendar><UID>1</UID><Name>Standard</Name>
+<WeekDays>
+<WeekDay><DayType>1</DayType><DayWorking>0</DayWorking></WeekDay>
+<WeekDay><DayType>2</DayType><DayWorking>1</DayWorking>
+<WorkingTimes><WorkingTime><FromTime>08:00</FromTime><ToTime>12:00</ToTime></WorkingTime>
+<WorkingTime><FromTime>13:00</FromTime><ToTime>17:00</ToTime></WorkingTime>
+</WorkingTimes></WeekDay>
+<WeekDay><DayType>3</DayType><DayWorking>1</DayWorking>
+<WorkingTimes><WorkingTime><FromTime>08:00</FromTime><ToTime>12:00</ToTime></WorkingTime>
+<WorkingTime><FromTime>13:00</FromTime><ToTime>17:00</ToTime></WorkingTime>
+</WorkingTimes></WeekDay>
+<WeekDay><DayType>4</DayType><DayWorking>1</DayWorking>
+<WorkingTimes><WorkingTime><FromTime>08:00</FromTime><ToTime>12:00</ToTime></WorkingTime>
+<WorkingTime><FromTime>13:00</FromTime><ToTime>17:00</ToTime></WorkingTime>
+</WorkingTimes></WeekDay>
+<WeekDay><DayType>5</DayType><DayWorking>1</DayWorking>
+<WorkingTimes><WorkingTime><FromTime>08:00</FromTime><ToTime>12:00</ToTime></WorkingTime>
+<WorkingTime><FromTime>13:00</FromTime><ToTime>17:00</ToTime></WorkingTime>
+</WorkingTimes></WeekDay>
+<WeekDay><DayType>6</DayType><DayWorking>1</DayWorking>
+<WorkingTimes><WorkingTime><FromTime>08:00</FromTime><ToTime>12:00</ToTime></WorkingTime>
+<WorkingTime><FromTime>13:00</FromTime><ToTime>17:00</ToTime></WorkingTime>
+</WorkingTimes></WeekDay>
+<WeekDay><DayType>7</DayType><DayWorking>0</DayWorking></WeekDay>
+</WeekDays>
+</Calendar>
+</Calendars>
+<Resources>
+<Resource><UID>1</UID><ID>1</ID><Name>مدیر پروژه</Name><Type>1</Type><StandardRate>350000</StandardRate></Resource>
+<Resource><UID>2</UID><ID>2</ID><Name>مهندس عمران</Name><Type>1</Type><StandardRate>250000</StandardRate></Resource>
+<Resource><UID>3</UID><ID>3</ID><Name>مهندس سازه</Name><Type>1</Type><StandardRate>230000</StandardRate></Resource>
+<Resource><UID>4</UID><ID>4</ID><Name>مهندس برق</Name><Type>1</Type><StandardRate>220000</StandardRate></Resource>
+<Resource><UID>5</UID><ID>5</ID><Name>مهندس مکانیک</Name><Type>1</Type><StandardRate>220000</StandardRate></Resource>
+<Resource><UID>6</UID><ID>6</ID><Name>سرپرست کارگاه</Name><Type>1</Type><StandardRate>180000</StandardRate></Resource>
+<Resource><UID>7</UID><ID>7</ID><Name>کارگر ساده</Name><Type>1</Type><StandardRate>90000</StandardRate></Resource>
+<Resource><UID>8</UID><ID>8</ID><Name>جوشکار اسکلت</Name><Type>1</Type><StandardRate>150000</StandardRate></Resource>
+<Resource><UID>9</UID><ID>9</ID><Name>نصاب پانل</Name><Type>1</Type><StandardRate>130000</StandardRate></Resource>
+<Resource><UID>10</UID><ID>10</ID><Name>بیل مکانیکی</Name><Type>1</Type><StandardRate>600000</StandardRate></Resource>
+<Resource><UID>11</UID><ID>11</ID><Name>لودر</Name><Type>1</Type><StandardRate>500000</StandardRate></Resource>
+<Resource><UID>12</UID><ID>12</ID><Name>جرثقیل 50 تن</Name><Type>1</Type><StandardRate>800000</StandardRate></Resource>
+<Resource><UID>13</UID><ID>13</ID><Name>تیم نظارت</Name><Type>1</Type><StandardRate>300000</StandardRate></Resource>
+</Resources>
+<Tasks>
+<Task><UID>0</UID><ID>0</ID><Name>پروژه ساخت کارخانه PVD</Name><OutlineLevel>0</OutlineLevel>
+<Start>2024-08-23T08:00:00</Start><Finish>2026-08-12T17:00:00</Finish>
+<Duration>PT4000H0M0S</Duration><PercentComplete>35</PercentComplete>
+<Cost>810250000000</Cost><BCWS>390250000000</BCWS><BCWP>284500000000</BCWP>
+<ACWP>294000000000</ACWP><CV>-9500000000</CV><SV>-105750000000</SV>
+</Task>
+<Task><UID>1</UID><ID>1</ID><Name>مدیریت پروژه</Name><OutlineLevel>1</OutlineLevel>
+<Start>2024-08-23T08:00:00</Start><Finish>2026-08-12T17:00:00</Finish>
+<Duration>PT4000H0M0S</Duration><PercentComplete>100</PercentComplete>
+<Cost>1500000000</Cost><BCWS>1500000000</BCWS><BCWP>1500000000</BCWP>
+<ACWP>1500000000</ACWP><CV>0</CV><SV>0</SV>
+<PredecessorLink><PredecessorUID>0</PredecessorUID></PredecessorLink>
+</Task>
+<Task><UID>2</UID><ID>2</ID><Name>طراحی و مهندسی</Name><OutlineLevel>1</OutlineLevel>
+<Start>2024-08-25T08:00:00</Start><Finish>2025-02-13T17:00:00</Finish>
+<Duration>PT1000H0M0S</Duration><PercentComplete>80</PercentComplete>
+<Cost>248000000000</Cost><BCWS>248000000000</BCWS><BCWP>198400000000</BCWP>
+<ACWP>5000000000</ACWP><CV>193400000000</CV><SV>-49600000000</SV>
+<PredecessorLink><PredecessorUID>1</PredecessorUID></PredecessorLink>
+</Task>
+<Task><UID>3</UID><ID>3</ID><Name>تامین و خرید</Name><OutlineLevel>1</OutlineLevel>
+<Start>2024-09-18T08:00:00</Start><Finish>2025-03-04T17:00:00</Finish>
+<Duration>PT960H0M0S</Duration><PercentComplete>60</PercentComplete>
+<Cost>340000000000</Cost><BCWS>340000000000</BCWS><BCWP>204000000000</BCWP>
+<ACWP>272000000000</ACWP><CV>-68000000000</CV><SV>-136000000000</SV>
+<PredecessorLink><PredecessorUID>2</PredecessorUID><LinkLag>4800</LinkLag></PredecessorLink>
+</Task>
+<Task><UID>4</UID><ID>4</ID><Name>خرید تجهیزات PVD</Name><OutlineLevel>2</OutlineLevel>
+<Start>2024-09-18T08:00:00</Start><Finish>2024-11-12T17:00:00</Finish>
+<Duration>PT320H0M0S</Duration><PercentComplete>100</PercentComplete>
+<Cost>272000000000</Cost><BCWS>272000000000</BCWS><BCWP>272000000000</BCWP>
+<ACWP>272000000000</ACWP><CV>0</CV><SV>0</SV>
+<PredecessorLink><PredecessorUID>3</PredecessorUID></PredecessorLink>
+</Task>
+<Task><UID>5</UID><ID>5</ID><Name>عملیات عمرانی</Name><OutlineLevel>1</OutlineLevel>
+<Start>2024-09-04T08:00:00</Start><Finish>2026-05-12T17:00:00</Finish>
+<Duration>PT1432H0M0S</Duration><PercentComplete>25</PercentComplete>
+<Cost>155000000000</Cost><BCWS>155000000000</BCWS><BCWP>38750000000</BCWP>
+<ACWP>17000000000</ACWP><CV>21750000000</CV><SV>-116250000000</SV>
+<PredecessorLink><PredecessorUID>1</PredecessorUID><LinkLag>4800</LinkLag></PredecessorLink>
+</Task>
+<Task><UID>6</UID><ID>6</ID><Name>فونداسیون</Name><OutlineLevel>2</OutlineLevel>
+<Start>2024-10-01T08:00:00</Start><Finish>2024-11-15T17:00:00</Finish>
+<Duration>PT296H0M0S</Duration><PercentComplete>30</PercentComplete>
+<Cost>25000000000</Cost><BCWS>25000000000</BCWS><BCWP>7500000000</BCWP>
+<ACWP>2000000000</ACWP><CV>5500000000</CV><SV>-17500000000</SV>
+<PredecessorLink><PredecessorUID>5</PredecessorUID></PredecessorLink>
+</Task>
+<Task><UID>7</UID><ID>7</ID><Name>سازه فلزی</Name><OutlineLevel>2</OutlineLevel>
+<Start>2025-03-03T08:00:00</Start><Finish>2025-04-20T17:00:00</Finish>
+<Duration>PT280H0M0S</Duration><PercentComplete>30</PercentComplete>
+<Cost>25000000000</Cost><BCWS>25000000000</BCWS><BCWP>7500000000</BCWP>
+<ACWP>15000000000</ACWP><CV>-7500000000</CV><SV>-17500000000</SV>
+<PredecessorLink><PredecessorUID>6</PredecessorUID><LinkLag>864000</LinkLag></PredecessorLink>
+</Task>
+<Task><UID>8</UID><ID>8</ID><Name>پایان پروژه</Name><OutlineLevel>1</OutlineLevel>
+<Start>2026-08-12T17:00:00</Start><Finish>2026-08-12T17:00:00</Finish>
+<Duration>PT0H0M0S</Duration><PercentComplete>0</PercentComplete>
+<PredecessorLink><PredecessorUID>7</PredecessorUID></PredecessorLink>
+</Task>
+</Tasks>
+<Assignments>
+<Assignment><TaskUID>1</TaskUID><ResourceUID>1</ResourceUID><Work>PT2000H0M0S</Work><Cost>700000000</Cost></Assignment>
+<Assignment><TaskUID>1</TaskUID><ResourceUID>13</ResourceUID><Work>PT2000H0M0S</Work><Cost>600000000</Cost></Assignment>
+<Assignment><TaskUID>2</TaskUID><ResourceUID>2</ResourceUID><Work>PT400H0M0S</Work><Cost>100000000</Cost></Assignment>
+<Assignment><TaskUID>2</TaskUID><ResourceUID>3</ResourceUID><Work>PT300H0M0S</Work><Cost>69000000</Cost></Assignment>
+<Assignment><TaskUID>4</TaskUID><ResourceUID>1</ResourceUID><Work>PT100H0M0S</Work><Cost>35000000</Cost></Assignment>
+<Assignment><TaskUID>5</TaskUID><ResourceUID>6</ResourceUID><Work>PT500H0M0S</Work><Cost>90000000</Cost></Assignment>
+<Assignment><TaskUID>5</TaskUID><ResourceUID>7</ResourceUID><Work>PT800H0M0S</Work><Cost>72000000</Cost></Assignment>
+<Assignment><TaskUID>6</TaskUID><ResourceUID>6</ResourceUID><Work>PT100H0M0S</Work><Cost>18000000</Cost></Assignment>
+<Assignment><TaskUID>6</TaskUID><ResourceUID>7</ResourceUID><Work>PT150H0M0S</Work><Cost>13500000</Cost></Assignment>
+<Assignment><TaskUID>7</TaskUID><ResourceUID>8</ResourceUID><Work>PT150H0M0S</Work><Cost>22500000</Cost></Assignment>
+<Assignment><TaskUID>7</TaskUID><ResourceUID>12</ResourceUID><Work>PT80H0M0S</Work><Cost>64000000</Cost></Assignment>
+</Assignments>
+</Project>
